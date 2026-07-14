@@ -1,0 +1,6 @@
+# Kedro with catalog-native dataset validation (feature branch under review):
+kedro @ git+https://github.com/kedro-org/kedro@feat/kep10-dataset-validation
+kedro-datasets[pandas-csvdataset, pandas-exceldataset, pandas-parquetdataset, plotly-plotlydataset, plotly-jsondataset, matplotlib-matplotlibdataset]>=3.0
+pandera[pandas]>=0.24
+scikit-learn~=1.5.1
+seaborn~=0.12.1
